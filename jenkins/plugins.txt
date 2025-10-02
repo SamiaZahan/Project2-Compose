@@ -6,3 +6,4 @@ docker-plugin
 audit-trail
 warnings-ng
 configuration-as-code
+matrix-auth
